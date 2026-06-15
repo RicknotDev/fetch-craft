@@ -1,0 +1,1 @@
+/home/ricky/Project3/target/debug/fetch-craft: /home/ricky/Project3/src/app.rs /home/ricky/Project3/src/colors.rs /home/ricky/Project3/src/config.rs /home/ricky/Project3/src/logos.rs /home/ricky/Project3/src/main.rs /home/ricky/Project3/src/modules.rs /home/ricky/Project3/src/presets.rs /home/ricky/Project3/src/preview.rs /home/ricky/Project3/src/ui.rs

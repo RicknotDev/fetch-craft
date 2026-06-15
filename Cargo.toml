@@ -1,0 +1,20 @@
+[package]
+name = "fetch-craft"
+version = "0.1.0"
+edition = "2021"
+authors = ["fetch-craft <noreply@example.com>"]
+description = "Interactive TUI for customizing fastfetch configs with live preview."
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0"
+crossterm = "0.27"
+ratatui = { version = "0.24", features = ["crossterm"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rand = "0.8"
+ureq = { version = "2.9", features = ["json"] }
+ansi-to-tui = "3"
+
+[profile.release]
+opt-level = 3
